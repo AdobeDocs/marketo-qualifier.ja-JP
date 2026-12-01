@@ -19,33 +19,32 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: ab54d20ccc80d88c3592d89c9f43feeb062ed82c
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '396'
-ht-degree: 3%
+source-wordcount: '451'
+ht-degree: 2%
 ---
 
 # プロファイル設定
 
 左側のナビゲーションで、**[!UICONTROL 設定]**&#x200B;を展開し、**[!UICONTROL プロファイル設定]**&#x200B;を選択します。 これらの設定を使用して、個人情報、メール接続、カレンダー、チャットの空き状況を管理します。
 
-![&#x200B; プロファイル設定](assets/profile-email-config.png)
+![ プロファイル設定](assets/profile-email-config.png)
 
 ## メールの設定
 
 「**[!UICONTROL メール設定]**」タブで、メール接続を設定します。
 
 * **[!UICONTROL メール接続]** — Microsoft OutlookまたはGoogleを選択し、サインインプロセスに従います。 必要に応じて、承認するアクセスと管理者の承認パスについては、[Connect Outlook](integrations.md#connect-outlook)を参照してください。
-* **[!UICONTROL 電子メール署名]** – 生成された電子メールで使用される署名を追加または更新します。 見込み客が時間を予約できるように、[&#x200B; ミーティング予約](outbound-workflows.md#meeting-booking)のリンクを含めます。
-* **[!UICONTROL ミーティング予約リンク]** - メール内でミーティング招待状を送信します。 ミーティングのURLを取得します。
+* **[!UICONTROL 電子メール署名]** – 生成された電子メールで使用される署名を追加または更新します。
 
 ### メール作成コンテキスト
 
-![&#x200B; メールのコンテキスト &#x200B;](assets/profile-email-instructions.png)
+![ メールのコンテキスト ](assets/profile-email-instructions.png)
 
 電子メールのトーン、構造、スタイルを設定するには、**[!UICONTROL 電子メール作成コンテキスト]**&#x200B;を使用して、電子メールの一貫性を保ちます。
 
-コンテキストは、**[!UICONTROL メール作成コンテキスト]**&#x200B;領域のプレーンマークダウンに書きます。
+コンテキストは、**[!UICONTROL メール作成コンテキスト]**領域のプレーンマークダウンに書きます。
 これを使用して、次の項目を定義します。
 
 * トーンとボイス
@@ -59,11 +58,15 @@ ht-degree: 3%
 
 ## カレンダー設定
 
-「**[!UICONTROL カレンダー設定]**」タブで、タイムゾーンと可用性を設定します。
+カレンダーを接続すると、個人予約ページと予約リンクが[!DNL Adobe Marketo Qualifier]に設定されます。 見込み客は自分のタイムゾーンで開封時間を確認します。 Marketo Qualifierでは、アウトリーチメールに予約リンクが追加されるため、スケジュール URLを作成したり貼り付けたりする必要はありません。
 
-* **[!UICONTROL カレンダー接続]**- **[!UICONTROL 接続]**&#x200B;を選択し、Microsoftのサインインプロセスに従います。
-* **[!UICONTROL ミーティング確認メール]** – 見込客がミーティングを予約した後に受信する確認メールの件名と本文を定義します。
+「**[!UICONTROL カレンダー設定]**」タブで、カレンダーを接続し、ミーティング設定を設定します。
+
+* **[!UICONTROL カレンダー接続]** – 「**[!UICONTROL Outlookに接続]**」または「**[!UICONTROL Googleに接続]**」を選択し、サインインプロセスに従います。
+* **[!UICONTROL ミーティング確認メール]** – 見込客がミーティングを予約した後に受信する確認メールの件名と本文を定義します。 会議にTeams リンクを追加するには、**[!UICONTROL Microsoft Teams会議リンクを含める]**&#x200B;を選択します。
 * **[!UICONTROL 環境設定]** - デフォルトのミーティングの長さとミーティング間のバッファーを設定します。
+
+開封時間は、[ カレンダーの空き状況](#calendar-availability)の設定に従います。 見込み客の予約エクスペリエンスと予約の記録方法については、[ ミーティング予約](outbound-workflows.md#meeting-booking)を参照してください。
 
 カレンダーの接続を解除した場合：
 
@@ -75,8 +78,8 @@ ht-degree: 3%
 
 Adobe Marketo Qualifierのカレンダーの空き状況は、次の2つの入力に基づいています。
 
-* OutlookやGmailなどの接続された作業カレンダー
-* **[!UICONTROL カレンダー設定]**&#x200B;の可用性とタイムスロットのルール
+* 接続されているOutlookまたはGoogle カレンダー
+* **[!UICONTROL カレンダーの可用性]**&#x200B;の可用性とタイムスロットのルール
 
 Marketo Qualifierは、接続されたカレンダーから、イベントの詳細ではなく、空き時間情報ステータスを読み取ります。 このステータスとルールを組み合わせることで、見込み客が予約できる時間枠を決定します。
 
@@ -92,6 +95,6 @@ Marketo Qualifierは、接続されたカレンダーから、イベントの詳
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; アウトバウンドワークフロー](outbound-workflows.md)
+>* [ アウトバウンドワークフロー](outbound-workflows.md)
 >* [統合](integrations.md)
 >* [タスク](tasks.md)

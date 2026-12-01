@@ -22,17 +22,17 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: fcdc5d36cbb1500cf984e1439291aa8dbf17b72b
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '404'
-ht-degree: 0%
+source-wordcount: '477'
+ht-degree: 1%
 ---
 
 # Adobe Marketo Qualifierのアウトバウンドパフォーマンス
 
 チーム全体のアウトバウンドアクティビティと結果を追跡するには、左側のナビゲーションで「**[!UICONTROL アウトバウンドパフォーマンス]**」を選択します。 ダッシュボードには、**[!UICONTROL 組織パフォーマンス]**&#x200B;と&#x200B;**[!UICONTROL キャンペーンパフォーマンス]**&#x200B;の2つのビューがあります。
 
-![&#x200B; アウトバウンドパフォーマンス &#x200B;](assets/outbound-performance.png){width="800" zoomable="yes"}
+![ アウトバウンドパフォーマンス ](assets/outbound-performance.png){width="800" zoomable="yes"}
 
 ## フィルターと期間
 
@@ -60,7 +60,7 @@ ht-degree: 0%
 
 * **タイル**：開封率とクリック率。デフォルトで表示されるので、様々なボリュームのキャンペーン間でパフォーマンスが比較されます。 送信、開封、クリック、返信数を表示するには、切り替えスイッチを選択します。
 * **週別メール傾向チャート**：週ごとのメールアクティビティ。
-* 代表的なメールパフォーマンステーブル。
+* 代表的なメールパフォーマンステーブル。 チームメンバーのテーブルを検索して、リスト全体をスクロールせずにメールの結果を見つけます。
 
 Marketo Qualifierでは、不在の返信やバウンスに対して個別のステータスを割り当てるため、見込み顧客とのエンゲージメントから区別できます。
 
@@ -80,9 +80,13 @@ Marketo Qualifierでは、不在の返信やバウンスに対して個別のス
 * **キャンペーン指標のトレンド チャート**：選択した期間のキャンペーン KPI。
 * **[!UICONTROL キャンペーン]**&#x200B;のテーブル：各キャンペーンの電子メール、会議、電話、LinkedIn メッセージのアクティビティ。 キャンペーンの代表レベルの詳細を表示するには、その行を展開します。
 
-予約の生成方法については、[&#x200B; ミーティング予約](outbound-workflows.md#meeting-booking)を参照してください。
+## 予約済みのミーティング
+
+**[!UICONTROL ミーティングが予約されました]**&#x200B;は、転送リンクを介した予約を含め、担当者の個人予約ページで行われた予約をカウントします。 各予約は、アウトバウンドワークフローとその背後にある担当者にリンクされています。 見込客がリンクを通じて代表者の電子メールと同僚の予約を転送した場合、その代表者の予約がカウントされます。
+
+予約エクスペリエンスと予約されたミーティングのリストについては、[ ミーティング予約](outbound-workflows.md#meeting-booking)を参照してください。
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; アウトバウンドワークフロー](outbound-workflows.md)
+>* [ アウトバウンドワークフロー](outbound-workflows.md)
 >* [タスク](tasks.md)

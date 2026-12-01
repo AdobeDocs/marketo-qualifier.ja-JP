@@ -4,9 +4,9 @@ description: スマートオーディエンス（Beta）を使用してアカウ
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 badgeBeta: label="ベータ版" type="Informative"
-source-git-commit: 633ca975d4fe58bdcc84caf633049ae1190b0f56
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '1313'
+source-wordcount: '1351'
 ht-degree: 1%
 ---
 
@@ -46,6 +46,9 @@ ht-degree: 1%
 | オーナーシップ | 名前付き所有者に割り当てられたアカウントまたはアカウント |
 | パイプライン | [Salesforce制限](#current-scope-and-limits)の対象となる、オープン商談の有無にかかわらずアカウント |
 | アカウントの詳細 | 名前、web サイトまたはドメイン、アカウント番号 |
+| CRM アカウントフィールド | カスタムフィールドと、業界で使用される値など、組織の選択リストの値 |
+
+SalesforceとMicrosoft Dynamics 365の場合、アカウントの説明には、カスタムフィールドを含む組織独自のCRM アカウントフィールドが使用されます。 一般的な業界名と異なる場合でも、組織が使用するピックリスト値を使用します。
 
 その他のサンプルリクエストには、以下が含まれます。
 
@@ -152,7 +155,6 @@ CRM情報を追加するには、`Add a column showing which accounts have an op
 Betaでは、次の制限に注意してください。
 
 * リクエストごとに1つの列または1つのシグナルを要求します。
-* スマートオーディエンスでは、標準のCRM アカウントフィールドを使用します。 カスタム CRM フィールドはサポートされていません。
 * アカウントが所有する製品によるフィルタリングはサポートされていません。
 * Salesforceの場合、オープン商談を持つアカウントを見つけることはできません。 オープンな機会がないアカウントを見つけることは、両方のCRMで機能します。
 * Salesforceでは、営業担当者など、特定の役職の採用に関するリクエストは利用できません。
@@ -161,5 +163,5 @@ Betaでは、次の制限に注意してください。
 >
 >* [アカウント](accounts.md)
 >* [見込み客](prospects.md)
->* [&#x200B; アウトバウンドワークフロー](outbound-workflows.md)
->* [AI チャット &#x200B;](ai-assistant.md)
+>* [ アウトバウンドワークフロー](outbound-workflows.md)
+>* [AI チャット ](ai-assistant.md)
