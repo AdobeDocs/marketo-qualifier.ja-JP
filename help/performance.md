@@ -32,7 +32,7 @@ ht-degree: 1%
 
 チーム全体のアウトバウンドアクティビティと結果を追跡するには、左側のナビゲーションで「**[!UICONTROL アウトバウンドパフォーマンス]**」を選択します。 ダッシュボードには、**[!UICONTROL 組織パフォーマンス]**&#x200B;と&#x200B;**[!UICONTROL キャンペーンパフォーマンス]**&#x200B;の2つのビューがあります。
 
-![ アウトバウンドパフォーマンス ](assets/outbound-performance.png){width="800" zoomable="yes"}
+![&#x200B; アウトバウンドパフォーマンス &#x200B;](assets/outbound-performance.png){width="800" zoomable="yes"}
 
 ## フィルターと期間
 
@@ -84,9 +84,9 @@ Marketo Qualifierでは、不在の返信やバウンスに対して個別のス
 
 **[!UICONTROL ミーティングが予約されました]**&#x200B;は、転送リンクを介した予約を含め、担当者の個人予約ページで行われた予約をカウントします。 各予約は、アウトバウンドワークフローとその背後にある担当者にリンクされています。 見込客がリンクを通じて代表者の電子メールと同僚の予約を転送した場合、その代表者の予約がカウントされます。
 
-予約エクスペリエンスと予約されたミーティングのリストについては、[ ミーティング予約](outbound-workflows.md#meeting-booking)を参照してください。
+予約エクスペリエンスと予約されたミーティングのリストについては、[&#x200B; ミーティング予約](outbound-workflows.md#meeting-booking)を参照してください。
 
 >[!MORELIKETHIS]
 >
->* [ アウトバウンドワークフロー](outbound-workflows.md)
+>* [&#x200B; アウトバウンドワークフロー](outbound-workflows.md)
 >* [タスク](tasks.md)
