@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
     internal-label: Customer engagement
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '1172'
+source-wordcount: '1225'
 ht-degree: 0%
 ---
 
@@ -75,6 +75,8 @@ ht-degree: 0%
 
 * **[!UICONTROL 完了をマーク]** – 呼び出し、InMailの送信、またはメールのレビューを行った後にこのアクションを使用します。 キューは次のタスクに進みます。
 * **[!UICONTROL スキップ]** – このアクションは、手順を完了できないが、見込み客をアウトバウンドワークフローに残しておきたい場合に使用します。 見込み客は次のケイデンスのステップに進みます。
+
+[&#x200B; アクティビティの同期](integrations.md#configure-activity-sync-outbound-mapping)が有効になっている場合、電話またはLinkedIn InMail タスクの完了をマークすると、一致する人物[!DNL Marketo Engage]の&#x200B;**[!UICONTROL Sales Phone Call]**&#x200B;または&#x200B;**[!UICONTROL Sales LinkedIn Activity]** アクティビティが自動的に記録されます。 アクティビティには、アウトバウンドワークフロー名、担当者、コールノートまたはInMail コンテンツが含まれます。 アクティビティを個別に記録する必要はありません。
 
 電話やLinkedInMailのタスクは、設定されたしきい値を超えて開いたままの場合、自動的にスキップできます。 自動スキップは、見込み客の電子メール配信を継続します。スケジュールされた電子メールの顧客接点には影響しません。
 

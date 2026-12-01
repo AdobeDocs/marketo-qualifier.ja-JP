@@ -9,15 +9,22 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '821'
-ht-degree: 10%
+source-wordcount: '1069'
+ht-degree: 9%
 ---
 # [!DNL Adobe Marketo Qualifier] リリースノート
 
 ## 2026年11月リリース
 
+* リードのリストに各リードのリンクされた取引先責任者の詳細を表示し、取引先責任者とアカウントのフィールドでリードをフィルタリングし、取引先責任者とアカウントのトークンを使用してリードにメールをパーソナライズします。 [詳細情報](prospects.md#show-contact-details-in-the-leads-list)。
+* 見込み客をアウトバウンドワークフローに追加したり、メールを承認したりするときは、見込み客を一括で選択します。 見込み客を追加する際に、Shift キーを押しながらクリックして範囲を選択します。 [詳細情報](outbound-workflows.md#step-5-add-prospects-and-start-email-generation)。
+* 予約されたミーティング、LinkedInのメール、アウトバウンドワークフローからの電話が[!DNL Marketo Engage]のアクティビティとして表示されるようになりました。マーケターは、スマートリスト、トリガー、レポートでそれらを使用できます。 [詳細情報](integrations.md#configure-activity-sync-outbound-mapping)。
+* カスタムフィールドや業界などの組織の選択リスト値など、独自のCRM アカウントフィールドを使用して、スマートオーディエンス（Beta）アカウントを説明します。 [詳細情報](smart-audience.md#describe-and-preview-accounts)。
+* アウトバウンドパフォーマンスの「メール」タブでチームメンバーを検索して、担当者のメール結果をすばやく見つけることができます。 [詳細情報](performance.md#emails-tab)。
+* 見込み客は[!DNL Adobe Marketo Qualifier]で自分の予約ページでミーティングを予約し、OutlookまたはGoogleのカレンダーの開封時間がタイムゾーンで表示されるようになりました。 予約リンクがアウトリーチメールに追加され、転送されたメールからの予約を含むあらゆる予約がカウントされ、予約されたミーティングが1か所に一覧表示されます。 [詳細情報](outbound-workflows.md#meeting-booking)。
+* 所有者、作成者、キャンペーン、親アカウントなど、別のレコードにリンクするCRM フィールドは、見込み客リスト、見込み客ページ、メールのパーソナライゼーションにレコードの名前を表示するようになりました。 管理者は、リンクされたフィールドと数値フィールドをフィルタリング可能にすることができるため、担当者は見込み客を名前でフィルタリングしたり、アカウントのリンクされたレコードで連絡先をフィルタリングしたり、「いいえ」などの数値でフィルタリングしたりできます。 従業員の。 [詳細情報](prospects.md#filter-and-find-prospects)。
 * WebhookまたはAPI資格情報を設定せずに、任意のトリガーまたはバッチ Smart Campaignに&#x200B;**[!UICONTROL Send to Marketo Qualifier]** フローステップを追加して、[!DNL Marketo Engage]から[!DNL Marketo Qualifier]にリードを送信します。 アウトバウンドワークフローに一致するリードは、レビューのためにオーナーに推奨されます。 [詳細情報](marketing-highlights-setup.md)。
 * 誰にリーチしたいのかを分かりやすい言葉で説明して、CRMのリードと取引先責任者のフィルターを作成し、あらゆるリードと取引先責任者のフィルターをアウトバウンドワークフローのターゲティングに使用し、一致する見込み客を保存する前にプレビューします。 [詳細情報](outbound-workflows.md#step-2-configure-targeting-filters)。
 * 役職や電子メールなどのテキストフィールドで、1つのフィルターにつき最大5つの値を使用して、見込み客を一度に複数の値でフィルタリングします。 [詳細情報](prospects.md#filter-and-find-prospects)。

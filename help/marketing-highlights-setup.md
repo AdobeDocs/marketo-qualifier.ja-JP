@@ -21,9 +21,9 @@ level_v2:
 topic_v2:
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
 workflow-type: tm+mt
-source-wordcount: '1011'
+source-wordcount: '1010'
 ht-degree: 2%
 ---
 
@@ -33,10 +33,10 @@ ht-degree: 2%
 
 フローステップは、次の両方のタイプのスマートキャンペーンで機能します。
 
-* **トリガーキャンペーン**&#x200B;は、電子メールの開封数やクリック数、リンクのクリック数、フォーム入力、web ページへの訪問数など、エンゲージメントを発生時に送信します。
+* **トリガーキャンペーン**&#x200B;は、電子メールの開封、リンクのクリック、フォーム入力、web ページへの訪問など、発生したエンゲージメントを送信します。
 * **バッチキャンペーン**&#x200B;は、キャンペーンが実行されるたびに適格リードを送信します。
 
-リードがアウトバウンドワークフローのターゲティング基準に一致した場合、Marketo Qualifierでは、コネクテッド CRMのオーナーにリードをレコメンドします。 オーナーは、登録とアウトリーチの前にリードをレビューし、承認します。 リードは自動的に登録されません。
+リードがアウトバウンドワークフローのターゲティング基準に一致した場合、Marketo Qualifierでは、コネクテッド CRMのオーナーにリードをレコメンドします。 割り当てられた担当者は、登録とアウトリーチの前にリードをレビューし、承認します。 リードは自動的に登録されません。
 
 マーケティングハイライトは、北米、EMEA、オーストラリアのすべての生産地域で利用できます。
 
@@ -49,7 +49,7 @@ ht-degree: 2%
 
 >[!IMPORTANT]
 >
->**[!UICONTROL Marketo Qualifierに送信]** フローステップでは、Webhook、エンドポイント URL、またはAPI資格情報は必要ありません。 Adobe Developer Consoleにアクセスして使用する必要はありません。 フローステップが使用できない場合は、Marketo管理者にお問い合わせください。
+>**[!UICONTROL Marketo Qualifierに送信]** フローステップでは、Webhook、エンドポイント URL、またはAPI資格情報は必要ありません。 これを使用するには、Adobe Developer Consoleにアクセスする必要はありません。 フローステップが使用できない場合は、Marketo管理者にお問い合わせください。
 
 ## スマートキャンペーンでリードを送信 {#send-leads-with-a-smart-campaign}
 
@@ -67,7 +67,7 @@ ht-degree: 2%
 
    アクティビティは、リードがどのように到着したかを示します。例：**[!UICONTROL バッチキャンペーンから追加]**。
 
-アウトバウンドワークフローのターゲティング基準に一致するリードは、CRM オーナーにのみ推奨されます。 レコメンデーションを確認するには、**[!UICONTROL タスク]** > **[!UICONTROL エージェントの提案]**&#x200B;を開きます。 [&#x200B; マーケティングハイライトから推奨事項を取得](outbound-workflows.md#automatically-enroll-prospects-from-marketing-highlights)および[&#x200B; エージェントの提案](tasks.md#agent-suggestions)を参照してください。
+アウトバウンドワークフローのターゲティング基準に一致するリードは、CRM所有者にのみ推奨されます。 レコメンデーションを確認するには、**[!UICONTROL タスク]** > **[!UICONTROL エージェントの提案]**&#x200B;を開きます。 [&#x200B; マーケティングハイライトから推奨事項を取得](outbound-workflows.md#automatically-enroll-prospects-from-marketing-highlights)および[&#x200B; エージェントの提案](tasks.md#agent-suggestions)を参照してください。
 
 ## 既存のWebhook設定 {#existing-webhook-setups}
 
@@ -89,7 +89,7 @@ ht-degree: 2%
 1. **[!UICONTROL Add API]**&#x200B;を選択し、**[!UICONTROL Experience Platform API]**&#x200B;を選択してから、**[!UICONTROL Next]**&#x200B;を選択します。
 1. 認証タイプとして&#x200B;**[!UICONTROL OAuth サーバー間]**&#x200B;を選択し、**[!UICONTROL 次]**&#x200B;を選択します。
 
-   **[!UICONTROL OAuth Server-to-Server]**&#x200B;を使用すると、[!DNL Marketo]はユーザーにログインを求めずに、そのサーバーから直接Marketo Qualifier APIを呼び出すことができます。
+   **[!UICONTROL OAuth Server-to-Server]** [!DNL Marketo]が、ユーザーにログインを求めずに、そのサーバーから直接Marketo Qualifier APIを呼び出せるようにします。
 
 1. `Marketo Qualifier Marketing Highlights Creds`など、45文字以下の資格情報名を入力してください。
 1. 製品プロファイルを関連付けるには、製品プロファイルを選択し、**[!UICONTROL 設定したAPIを保存]**&#x200B;を選択します。
@@ -97,7 +97,7 @@ ht-degree: 2%
 
 >[!WARNING]
 >
->クライアントの秘密鍵を保持します。 パスワードのように扱い、電子メールで送信しないでください。 組織で承認されたセキュアチャネルを使用して、Webhookを設定するユーザーと共有します。
+>クライアントの秘密鍵を保持します。 パスワードとして扱い、電子メールで送信しないでください。 組織で承認されたセキュアチャネルを使用して、Webhookを設定するユーザーと共有します。
 
 ### パート B：エンドポイントと識別子の収集 {#part-b-gather-your-endpoint-and-identifiers}
 
