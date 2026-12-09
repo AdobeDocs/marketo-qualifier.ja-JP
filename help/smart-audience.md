@@ -16,7 +16,7 @@ ht-degree: 1%
 
 ランディングページを開くには、左側のナビゲーションで「**[!UICONTROL スマートオーディエンス]**」を選択します。
 
-![ オーディエンスとスタータープロンプトの例を含むスマートなオーディエンスランディングページ ](assets/smart-audience-default.png){width="800" zoomable="yes"}
+![&#x200B; オーディエンスとスタータープロンプトの例を含むスマートなオーディエンスランディングページ &#x200B;](assets/smart-audience-default.png){width="800" zoomable="yes"}
 
 グリッド、フィルター、ボタンを使用してリストビューで作業するか、チャットを使用して必要なものを説明します。 両方とも同じリストで作業します。一方の変更は他方に表示されます。 変更がすぐに表示されない場合は、**[!UICONTROL 更新]**&#x200B;を選択します。
 
@@ -167,5 +167,5 @@ Betaでは、次の制限に注意してください。
 >
 >* [アカウント](accounts.md)
 >* [見込み客](prospects.md)
->* [ アウトバウンドワークフロー](outbound-workflows.md)
->* [AI チャット ](ai-assistant.md)
+>* [&#x200B; アウトバウンドワークフロー](outbound-workflows.md)
+>* [AI チャット &#x200B;](ai-assistant.md)
