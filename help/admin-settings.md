@@ -26,15 +26,19 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1540'
+source-wordcount: '1565'
 ht-degree: 0%
 ---
 
 # 管理者設定
 
 **[!UICONTROL 管理者設定]**&#x200B;を使用して、CRM統合の設定、ナレッジセンターの管理、メールのオプトアウトの設定を行います。
+
+管理ページを開くには、左側のナビゲーションで&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 管理者設定]**&#x200B;を選択します。
+
+![接続されたSalesforce CRMとフィールドマッピングを示す管理者設定ランディングページ &#x200B;](assets/admin-settings-default.png){width="800" zoomable="yes"}
 
 [!DNL Adobe Marketo Qualifier] SalesforceまたはMicrosoft Dynamics 365に接続します。 この連携により、Account Qualification Agent（AQA）では、リード、アカウント、取引先責任者、アクティビティ、所有者を一貫して把握できます。 また、Marketo Qualifierでは、アウトリーチアクティビティとオプトアウトステータスをCRMに書き込み、アウトリーチアクティビティをMarketoに同期することもできます。
 

@@ -21,10 +21,10 @@ level_v2:
 topic_v2:
   - id: bbbea26f-9621-49eb-9ab8-e06fb3bbce8c
     internal-label: Artificial intelligence
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 17%
+source-wordcount: '577'
+ht-degree: 16%
 ---
 
 # [!DNL Adobe Marketo Qualifier]
@@ -48,6 +48,10 @@ ht-degree: 17%
 
 ## ホームページの使用
 
+毎日の開始点を開くには、左側のナビゲーションで「**[!UICONTROL ホーム]**」を選択します。
+
+![AI チャット、今後のタスク、エージェントのレコメンデーションを含むホームページ &#x200B;](assets/home-default.png){width="800" zoomable="yes"}
+
 ホームページは、日々の作業の出発点となります。 初めてのガイダンスとスタータープロンプトにより、**[!UICONTROL AI チャット]**&#x200B;を開いて質問することができます。 クイックリンクを使用すると、**[!UICONTROL 見込み客]**、**[!UICONTROL アウトバウンドワークフロー]**、**[!UICONTROL タスク]**&#x200B;に直接アクセスできます。
 
 ホームページには、今後のタスクとアウトバウンドワークフローも表示されます。 タスクリストで、カレンダータスクまたはエージェントが提案したタスクを選択して、次に重要な作業に集中できます。
@@ -58,11 +62,11 @@ ht-degree: 17%
 :::card
 ![アイコン](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=ja)
 
-基本を学ぶ
+今すぐ始める
 
 ユーザーグループとCRM接続に対する1回限りの管理者設定を完了します。
 
-[基本を学ぶ](getting-started.md)
+[今すぐ始める](getting-started.md)
 :::
 
 :::card

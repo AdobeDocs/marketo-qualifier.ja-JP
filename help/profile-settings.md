@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '459'
 ht-degree: 2%
 ---
 
@@ -29,7 +29,7 @@ ht-degree: 2%
 
 左側のナビゲーションで、**[!UICONTROL 設定]**&#x200B;を展開し、**[!UICONTROL プロファイル設定]**&#x200B;を選択します。 これらの設定を使用して、個人情報、メール接続、カレンダー、チャットの空き状況を管理します。
 
-![&#x200B; プロファイル設定](assets/profile-email-config.png)
+![電子メール接続と署名設定を含むプロファイル設定ランディングページ &#x200B;](assets/profile-settings-default.png){width="800" zoomable="yes"}
 
 ## メールの設定
 

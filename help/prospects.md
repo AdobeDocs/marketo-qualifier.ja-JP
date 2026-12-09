@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
 source-wordcount: '1339'
 ht-degree: 0%
@@ -36,9 +36,9 @@ ht-degree: 0%
 
 アクセスできるリードと連絡先を表示するには、左側のナビゲーションで「**[!UICONTROL 見込み客]**」を選択します。 リストを使用して、各見込み客のステータスと最新のアクティビティを確認します。
 
-所有者、作成者、キャンペーン、親アカウントなどのレコードにリンクされているCRM フィールドには、リンクされたレコードの名前が表示されます。
+![&#x200B; リード タブ、フィルター、見込み客テーブルを含む見込み客ランディングページ &#x200B;](assets/prospects-default.png){width="800" zoomable="yes"}
 
-リードのステータスと見込み客の管理の最後のアクティビティを表示する![見込み客テーブル &#x200B;](./assets/prospects.png){width="800" zoomable="yes"}
+所有者、作成者、キャンペーン、親アカウントなどのレコードにリンクされているCRM フィールドには、リンクされたレコードの名前が表示されます。
 
 * **[!UICONTROL リード]**&#x200B;接続されたCRMで割り当てられたリード（各リードのリンクされた連絡先の詳細を含む）が使用可能な場合。
 * 関連アカウントを含め、接続されたCRMで割り当てられた&#x200B;**[!UICONTROL 連絡先]**&#x200B;件の連絡先。 連絡先の詳細には、所有者の名前も含まれます。 これらの詳細は、SalesforceおよびMicrosoft Dynamics 365で確認できます。
@@ -81,7 +81,7 @@ CRMから来ない見込み客を追加するには：
 
    ![&#x200B; ユーザーリスト &#x200B;](assets/prospects-people-list.png){width="800" zoomable="yes"}
 
-1. **[!UICONTROL +人を追加]**&#x200B;を選択してから、**[!UICONTROL CSVを読み込み]**&#x200B;または&#x200B;**[!UICONTROL 人を追加]**&#x200B;を選択します。
+1. Select **[!UICONTROL +人物を追加]**&#x200B;してから、**[!UICONTROL CSVの読み込み]**&#x200B;または&#x200B;**[!UICONTROL 人物を追加]**&#x200B;を選択します。
 
    * CSVを読み込む場合は、`firstname,email`形式のCSVをアップロードします。
      名前とメールアドレスが必要です。 姓はオプションです。 CSV テンプレートにはCRM リード ID列は含まれていませんが、読み込む前に列とその値をファイルに追加できます。 読み込みに失敗した場合は、エラーメッセージでフィールドまたは値を修正し、ファイルを再度アップロードします。

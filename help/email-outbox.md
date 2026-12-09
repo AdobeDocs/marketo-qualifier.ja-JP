@@ -18,15 +18,17 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: fcdc5d36cbb1500cf984e1439291aa8dbf17b72b
+source-git-commit: 9c0db01be086cb6f48022f8b689db8bf2fc1cb41
 workflow-type: tm+mt
-source-wordcount: '330'
+source-wordcount: '342'
 ht-degree: 0%
 ---
 
 # 電子メール送信トレイ
 
 **[!UICONTROL 電子メール送信]**&#x200B;を使用して、送信ワークフローと返信によって送信された電子メールを確認します。 何が送信されたかを確認し、コンテキストで返信を読み取り、メッセージを送信したアウトバウンドワークフローを開くことができます。
+
+送信トレイを開くには、左側のナビゲーションで「**[!UICONTROL アクティビティ]**」 > 「**[!UICONTROL 電子メール送信]**」を選択します。
 
 このページには、左側にメールのリスト、右側に閲覧表示の2つのパネルがあります。 区切り記号をドラッグして、リストのサイズを変更します。
 
