@@ -9,12 +9,19 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: 1b13b182b776816186d45362d06076d94d69eb68
 workflow-type: tm+mt
-source-wordcount: '1069'
-ht-degree: 9%
+source-wordcount: '1185'
+ht-degree: 8%
 ---
 # [!DNL Adobe Marketo Qualifier] リリースノート
+
+## 今後のリリース
+
+これらの更新の公開日を決定する必要があります。
+
+* 新しくデザインされたレビューの顧客接点ページで下書きを確認できます。 どの見込み客がすべてのチェックに合格したか、レビュー用にフラグ付けされたか、生成できなかったかを確認し、5つの品質チェックのスコアを比較します。 特定のフィードバックを使用して、ドラフトを修正する、ドラフトが書面どおりに適している場合はレビューをスキップする、選択した見込み顧客にドラフトを書き換える、といった操作が可能です。 [詳細情報](outbound-workflows.md#review-and-refine-generated-emails)。
+* アウトバウンドワークフローとアウトバウンドパフォーマンスの「概要」タブは、独自の結果で開き、同じフィルターと期間に対して、同じアクティブな見込み顧客とミーティングの予約済み数を表示します。 フィルターをクリアすると、組織全体が表示されます。 アウトバウンドパフォーマンスのCampaigns テーブルを任意の列で並べ替えます。 [詳細情報](performance.md#overview-tab)。
 
 ## 2026年11月リリース
 
@@ -74,7 +81,7 @@ ht-degree: 9%
 
 このリリースには次のものが含まれます。
 
-* AIが生成したアクティビティの概要とシグナルベースのスコアリングによる、見込み顧客とアカウントの優先順位付け。 [見込み顧客に関する詳細](prospects.md#review-prospect-details)または[&#x200B; アカウント &#x200B;](accounts.md#account-insights)を確認します。
+* AIが生成したアクティビティの概要とシグナルベースのスコアリングによる、見込み顧客とアカウントの優先順位付け。 [見込み顧客に関する詳細](prospects.md#review-prospect-details)または[ アカウント ](accounts.md#account-insights)を確認します。
 * AIが提案したケイデンスとドラフト付きメールによる、目標主導のアウトバウンドワークフロー。 [詳細情報](outbound-workflows.md)。
 * 電話、LinkedInMails、メールレビュー用の統合タスクキュー。 [詳細情報](tasks.md)。
 * カレンダー統合によるミーティングの自動予約。 [詳細情報](outbound-workflows.md#meeting-booking)。

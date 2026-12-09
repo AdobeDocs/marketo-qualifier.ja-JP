@@ -4,15 +4,19 @@ description: スマートオーディエンス（Beta）を使用してアカウ
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 badgeBeta: label="ベータ版" type="Informative"
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1351'
+source-wordcount: '1374'
 ht-degree: 1%
 ---
 
 # スマートオーディエンス（Beta）
 
 スマートオーディエンス （Beta）は、[!DNL Adobe Marketo Qualifier]で次に作業するアカウントと人物を見つけるのに役立ちます。 オーディエンスを平易な言葉で説明し、CRM データや成長シグナルでアカウントリストを絞り込み、関連性の高いリードを見つけ、選択したリードをアウトバウンドワークフローに追加することができます。
+
+ランディングページを開くには、左側のナビゲーションで「**[!UICONTROL スマートオーディエンス]**」を選択します。
+
+![ オーディエンスとスタータープロンプトの例を含むスマートなオーディエンスランディングページ ](assets/smart-audience-default.png){width="800" zoomable="yes"}
 
 グリッド、フィルター、ボタンを使用してリストビューで作業するか、チャットを使用して必要なものを説明します。 両方とも同じリストで作業します。一方の変更は他方に表示されます。 変更がすぐに表示されない場合は、**[!UICONTROL 更新]**&#x200B;を選択します。
 
@@ -142,7 +146,7 @@ CRM情報を追加するには、`Add a column showing which accounts have an op
 リードを確認したら、既存のアウトバウンドワークフローにリードを追加します。
 
 1. 「**[!UICONTROL リード]**」タブで、必要なリードをフィルタリングして選択します。 例えば、メールアドレスと最低スコアが70のリードを選択します。
-1. 「**[!UICONTROL アウトバウンドワークフローに追加]**」を選択します。
+1. Select **[!UICONTROL アウトバウンドワークフローに追加]**。
 1. ワークフローを選択して確認します。
 1. 確認を確認します。 **[!UICONTROL ワークフロー]**&#x200B;列には、追加されたリードに対して&#x200B;**[!UICONTROL 割り当て]**&#x200B;が表示されます。
 
@@ -163,5 +167,5 @@ Betaでは、次の制限に注意してください。
 >
 >* [アカウント](accounts.md)
 >* [見込み客](prospects.md)
->* [&#x200B; アウトバウンドワークフロー](outbound-workflows.md)
->* [AI チャット &#x200B;](ai-assistant.md)
+>* [ アウトバウンドワークフロー](outbound-workflows.md)
+>* [AI チャット ](ai-assistant.md)

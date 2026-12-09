@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '459'
 ht-degree: 2%
 ---
 
@@ -29,7 +29,7 @@ ht-degree: 2%
 
 左側のナビゲーションで、**[!UICONTROL 設定]**&#x200B;を展開し、**[!UICONTROL プロファイル設定]**&#x200B;を選択します。 これらの設定を使用して、個人情報、メール接続、カレンダー、チャットの空き状況を管理します。
 
-![&#x200B; プロファイル設定](assets/profile-email-config.png)
+![電子メール接続と署名設定を含むプロファイル設定ランディングページ ](assets/profile-settings-default.png){width="800" zoomable="yes"}
 
 ## メールの設定
 
@@ -40,11 +40,11 @@ ht-degree: 2%
 
 ### メール作成コンテキスト
 
-![&#x200B; メールのコンテキスト &#x200B;](assets/profile-email-instructions.png)
+![ メールのコンテキスト ](assets/profile-email-instructions.png)
 
 電子メールのトーン、構造、スタイルを設定するには、**[!UICONTROL 電子メール作成コンテキスト]**&#x200B;を使用して、電子メールの一貫性を保ちます。
 
-コンテキストは、**[!UICONTROL メール作成コンテキスト]**&#x200B;領域のプレーンマークダウンに書きます。
+コンテキストは、**[!UICONTROL メール作成コンテキスト]**領域のプレーンマークダウンに書きます。
 これを使用して、次の項目を定義します。
 
 * トーンとボイス
@@ -66,7 +66,7 @@ ht-degree: 2%
 * **[!UICONTROL ミーティング確認メール]** – 見込客がミーティングを予約した後に受信する確認メールの件名と本文を定義します。 会議にTeams リンクを追加するには、**[!UICONTROL Microsoft Teams会議リンクを含める]**&#x200B;を選択します。
 * **[!UICONTROL 環境設定]** - デフォルトのミーティングの長さとミーティング間のバッファーを設定します。
 
-開封時間は、[&#x200B; カレンダーの空き状況](#calendar-availability)の設定に従います。 見込み客の予約エクスペリエンスと予約の記録方法については、[&#x200B; ミーティング予約](outbound-workflows.md#meeting-booking)を参照してください。
+開封時間は、[ カレンダーの空き状況](#calendar-availability)の設定に従います。 見込み客の予約エクスペリエンスと予約の記録方法については、[ ミーティング予約](outbound-workflows.md#meeting-booking)を参照してください。
 
 カレンダーの接続を解除した場合：
 
@@ -95,6 +95,6 @@ Marketo Qualifierは、接続されたカレンダーから、イベントの詳
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; アウトバウンドワークフロー](outbound-workflows.md)
+>* [ アウトバウンドワークフロー](outbound-workflows.md)
 >* [統合](integrations.md)
 >* [タスク](tasks.md)

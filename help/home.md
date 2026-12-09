@@ -21,22 +21,22 @@ level_v2:
 topic_v2:
   - id: bbbea26f-9621-49eb-9ab8-e06fb3bbce8c
     internal-label: Artificial intelligence
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 17%
+source-wordcount: '577'
+ht-degree: 16%
 ---
 
 # [!DNL Adobe Marketo Qualifier]
 
 [!DNL Adobe Marketo Qualifier]は、ビジネス開発担当者（BDR）向けの見込み顧客の選定、アウトリーチ、クロスチャネルのバイヤーエンゲージメントを自動化する、AIを活用したアプリです。 Account Qualification Agentは、アカウントと見込み顧客を分析し、次のステップに進むための準備ができているアカウントに優先順位を付け、CRM データにもとづいてパーソナライズされたアウトリーチを作成します。
 
-このアプリは、[!DNL Marketo Engage]、[!DNL Marketo Optimizer]、[!DNL Marketo Measure]と共に[!DNL Marketo]製品ファミリーの一部です。 BDRは、[CRM プラグイン &#x200B;](crm-plugin-setup.md)を使用して、SalesforceまたはMicrosoft Dynamics 365内で直接ビジネスインテリジェンスにアクセスできます。また、メールプラグインを使用して、Outlookでビジネスインテリジェンスにアクセスできます。
+このアプリは、[!DNL Marketo Engage]、[!DNL Marketo Optimizer]、[!DNL Marketo Measure]と共に[!DNL Marketo]製品ファミリーの一部です。 BDRは、[CRM プラグイン ](crm-plugin-setup.md)を使用して、SalesforceまたはMicrosoft Dynamics 365内で直接ビジネスインテリジェンスにアクセスできます。また、メールプラグインを使用して、Outlookでビジネスインテリジェンスにアクセスできます。
 
 ## [!DNL Marketo Qualifier]でできること
 
 * AIが生成したアクティビティの概要とシグナルベースの優先順位付けにより、**見込み顧客とアカウントの優先順位付け**。
-* **アカウントを平易な言葉で説明し、CRM データと成長シグナルを追加し、アウトバウンドワークフローのスコアリングリードを確認することで、[&#x200B; スマートオーディエンス（Beta）](smart-audience.md)**&#x200B;でターゲットリストを構築します。
+* **アカウントを平易な言葉で説明し、CRM データと成長シグナルを追加し、アウトバウンドワークフローのスコアリングリードを確認することで、[ スマートオーディエンス（Beta）](smart-audience.md)**&#x200B;でターゲットリストを構築します。
 * **AIがケイデンスを提案し、各見込客にパーソナライズされたメールを作成する、目標主導型のアウトバウンドワークフロー**&#x200B;を構築します。
 * **電話、LinkedIn InMails、メールレビュー用の1つのキュー**&#x200B;でアウトリーチを処理します。
 * カレンダーを接続すると、**ミーティングを自動的に予約**&#x200B;できます。 個人の予約リンクがアウトリーチメールに追加されます。
@@ -44,9 +44,13 @@ ht-degree: 17%
 * **CRM、エンゲージメント、ナレッジセンターのデータを使用するAI チャットを使用して、自然言語で質問する**。
 * **電子メールとミーティング予約レポートを使用して、アウトリーチのパフォーマンス**&#x200B;を追跡します。
 
->[!VIDEO](https://video.tv.adobe.com/v/3505350?captions=jpn)
+>[!VIDEO](https://video.tv.adobe.com/v/3505339)
 
 ## ホームページの使用
+
+毎日の開始点を開くには、左側のナビゲーションで「**[!UICONTROL ホーム]**」を選択します。
+
+![AI チャット、今後のタスク、エージェントのレコメンデーションを含むホームページ ](assets/home-default.png){width="800" zoomable="yes"}
 
 ホームページは、日々の作業の出発点となります。 初めてのガイダンスとスタータープロンプトにより、**[!UICONTROL AI チャット]**&#x200B;を開いて質問することができます。 クイックリンクを使用すると、**[!UICONTROL 見込み客]**、**[!UICONTROL アウトバウンドワークフロー]**、**[!UICONTROL タスク]**&#x200B;に直接アクセスできます。
 
@@ -56,17 +60,17 @@ ht-degree: 17%
 
 ::::landing-cards-container
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
 
-基本を学ぶ
+今すぐ始める
 
 ユーザーグループとCRM接続に対する1回限りの管理者設定を完了します。
 
-[基本を学ぶ](getting-started.md)
+[今すぐ始める](getting-started.md)
 :::
 
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 見込み客
 
@@ -76,7 +80,7 @@ ht-degree: 17%
 :::
 
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 アカウント
 
@@ -86,7 +90,7 @@ ht-degree: 17%
 :::
 
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 スマートオーディエンス（Beta）
 
@@ -96,7 +100,7 @@ ht-degree: 17%
 :::
 
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/code-branch.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
 
 アウトバウンドワークフロー
 
@@ -106,7 +110,7 @@ AIを活用してパーソナライズされたメールで、目標主導型の
 :::
 
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 タスク
 
@@ -116,7 +120,7 @@ AIを活用してパーソナライズされたメールで、目標主導型の
 :::
 
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 パフォーマンス
 
@@ -126,7 +130,7 @@ AIを活用してパーソナライズされたメールで、目標主導型の
 :::
 
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 ナレッジセンター
 
@@ -136,7 +140,7 @@ AIのアウトリーチとマテリアル内の支援を基盤とするプレイ
 :::
 
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
 
 統合
 
@@ -146,7 +150,7 @@ SalesforceやMicrosoft Dynamics 365と接続してフィールドをマッピン
 :::
 
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 CRM プラグインの設定
 
@@ -156,7 +160,7 @@ CRM プラグインをインストールし、アウトバウンドワークフ�
 :::
 
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 プロファイル設定
 
@@ -166,7 +170,7 @@ CRM プラグインをインストールし、アウトバウンドワークフ�
 :::
 
 :::card
-![アイコン](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=ja)
+![アイコン](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
 
 AI チャット
 

@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
     internal-label: Customer engagement
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1225'
+source-wordcount: '1236'
 ht-degree: 0%
 ---
 
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 左側のナビゲーションで、**[!UICONTROL アクティビティ]** > **[!UICONTROL タスク]**&#x200B;に移動します。
 
-![&#x200B; タスクパネル &#x200B;](assets/tasks.png)
+![手動タスクキューと選択したメールレビュータスクを含むタスクランディングページ ](assets/tasks-default.png){width="800" zoomable="yes"}
 
 ## タスクビュー
 
@@ -54,7 +54,7 @@ ht-degree: 0%
 
 * **[!UICONTROL メールレビュー]** - [!DNL Adobe Marketo Qualifier]が見込み客のパーソナライズされたメールを生成した後に作成されます。 アウトリーチが始まる前にドラフトを確認して承認するには、**[!UICONTROL メールを確認]**&#x200B;を選択します。 [生成された電子メールの確認と調整](outbound-workflows.md#review-and-refine-generated-emails)を参照してください。
 
-![&#x200B; メールレビュー](assets/tasks-review.png)
+![ メールレビュー](assets/tasks-review.png)
 
 ### 作業パネル
 
@@ -76,7 +76,7 @@ ht-degree: 0%
 * **[!UICONTROL 完了をマーク]** – 呼び出し、InMailの送信、またはメールのレビューを行った後にこのアクションを使用します。 キューは次のタスクに進みます。
 * **[!UICONTROL スキップ]** – このアクションは、手順を完了できないが、見込み客をアウトバウンドワークフローに残しておきたい場合に使用します。 見込み客は次のケイデンスのステップに進みます。
 
-[&#x200B; アクティビティの同期](integrations.md#configure-activity-sync-outbound-mapping)が有効になっている場合、電話またはLinkedIn InMail タスクの完了をマークすると、一致する人物[!DNL Marketo Engage]の&#x200B;**[!UICONTROL Sales Phone Call]**&#x200B;または&#x200B;**[!UICONTROL Sales LinkedIn Activity]** アクティビティが自動的に記録されます。 アクティビティには、アウトバウンドワークフロー名、担当者、コールノートまたはInMail コンテンツが含まれます。 アクティビティを個別に記録する必要はありません。
+[ アクティビティの同期](integrations.md#configure-activity-sync-outbound-mapping)が有効になっている場合、電話またはLinkedIn InMail タスクの完了をマークすると、一致する人物[!DNL Marketo Engage]の&#x200B;**[!UICONTROL Sales Phone Call]**&#x200B;または&#x200B;**[!UICONTROL Sales LinkedIn Activity]** アクティビティが自動的に記録されます。 アクティビティには、アウトバウンドワークフロー名、担当者、コールノートまたはInMail コンテンツが含まれます。 アクティビティを個別に記録する必要はありません。
 
 電話やLinkedInMailのタスクは、設定されたしきい値を超えて開いたままの場合、自動的にスキップできます。 自動スキップは、見込み客の電子メール配信を継続します。スケジュールされた電子メールの顧客接点には影響しません。
 
@@ -111,9 +111,9 @@ ht-degree: 0%
 
 ## エージェントの提案
 
-**[!UICONTROL エージェントの提案]** タブには、設定済みの[&#x200B; アウトバウンドワークフローのターゲティングフィルター](outbound-workflows.md#step-2-configure-targeting-filters)のフルセットを使用して、登録に推奨される見込み顧客が一覧表示されます。 レコメンデーションを有効にするには、[&#x200B; アウトバウンドワークフロー](outbound-workflows.md)を参照してください。
+**[!UICONTROL エージェントの提案]** タブには、設定済みの[ アウトバウンドワークフローのターゲティングフィルター](outbound-workflows.md#step-2-configure-targeting-filters)のフルセットを使用して、登録に推奨される見込み顧客が一覧表示されます。 レコメンデーションを有効にするには、[ アウトバウンドワークフロー](outbound-workflows.md)を参照してください。
 
-[!DNL Marketo Engage]から&#x200B;**[!UICONTROL Marketo Qualifierに送信]** フローステップで送信されたリードは、アウトバウンドワークフローのターゲティング条件に一致する場合も、ここに表示されます。 各リードは、コネクテッドSalesforceまたはMicrosoft Dynamics 365 CRMのオーナーにのみ推奨されます。 マーケターは、登録前に見込み客のレビューと承認をおこないます。Adobe Marketo Engageからリードを送信しても、自動的に登録されるわけではありません。 [&#x200B; マーケティングハイライトの設定](marketing-highlights-setup.md)を参照してください。
+[!DNL Marketo Engage]から&#x200B;**[!UICONTROL Marketo Qualifierに送信]** フローステップで送信されたリードは、アウトバウンドワークフローのターゲティング条件に一致する場合も、ここに表示されます。 各リードは、コネクテッドSalesforceまたはMicrosoft Dynamics 365 CRMのオーナーにのみ推奨されます。 マーケターは、登録前に見込み客のレビューと承認をおこないます。Adobe Marketo Engageからリードを送信しても、自動的に登録されるわけではありません。 [ マーケティングハイライトの設定](marketing-highlights-setup.md)を参照してください。
 
 作業パネルで提案を確認するには、その提案を選択します。
 
@@ -134,7 +134,7 @@ ht-degree: 0%
 * 最新のメッセージだけでなく、メール全体のスレッド。
 * ナレッジセンターの資料と製品調査。
 * アカウントシグナル：最近のニュース、マーケティングエンゲージメント、CRM アクティビティなど
-* 保存した[&#x200B; メール作成コンテキスト &#x200B;](profile-settings.md#email-drafting-context)。
+* 保存した[ メール作成コンテキスト ](profile-settings.md#email-drafting-context)。
 
 アシスタントは、見込み客の意図に合わせて応答を適応させます。 たとえば、ミーティングのリクエストに対して予約リンクを通じて時間を提供したり、見込み客が興味を持ったときに価値を強化したり、資料からの商品に関する質問に答えたり、関連するアセットを共有したり、差別化担当者と異議を申し立てたり、見込み客が延期を望んでいる場合に低圧力で対応したりすることができます。
 
@@ -148,7 +148,7 @@ ht-degree: 0%
 
 ## アウトバウンドワークフローからのタスクの完了
 
-アウトバウンドワークフローの&#x200B;**[!UICONTROL エンゲージメント済み見込み顧客]** ビューでは、手動タッチポイントが、完了と同じ&#x200B;**[!UICONTROL マーク]**、**[!UICONTROL スキップ]**、およびメモのオプションを提供します。 タスクを完了すると、**[!UICONTROL タスク]** ページのステータスも更新されます。 [&#x200B; アウトバウンドワークフロー](outbound-workflows.md)を参照してください。
+アウトバウンドワークフローの&#x200B;**[!UICONTROL エンゲージメント済み見込み顧客]** ビューでは、手動タッチポイントが、完了と同じ&#x200B;**[!UICONTROL マーク]**、**[!UICONTROL スキップ]**、およびメモのオプションを提供します。 タスクを完了すると、**[!UICONTROL タスク]** ページのステータスも更新されます。 [ アウトバウンドワークフロー](outbound-workflows.md)を参照してください。
 
 ## 空の状態
 
@@ -158,6 +158,6 @@ ht-degree: 0%
 
 >[!MORELIKETHIS]
 >
->* [&#x200B; アウトバウンドワークフロー](outbound-workflows.md)
->* [&#x200B; アウトバウンドパフォーマンス &#x200B;](performance.md)
+>* [ アウトバウンドワークフロー](outbound-workflows.md)
+>* [ アウトバウンドパフォーマンス ](performance.md)
 >* [見込み客](prospects.md)
