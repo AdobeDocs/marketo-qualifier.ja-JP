@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '459'
+source-wordcount: '475'
 ht-degree: 2%
 ---
 
@@ -42,9 +42,9 @@ ht-degree: 2%
 
 ![&#x200B; メールのコンテキスト &#x200B;](assets/profile-email-instructions.png)
 
-電子メールのトーン、構造、スタイルを設定するには、**[!UICONTROL 電子メール作成コンテキスト]**&#x200B;を使用して、電子メールの一貫性を保ちます。
+電子メールのトーン、構造、スタイルを一貫して設定するには、「プロファイル設定」の「**[!UICONTROL 電子メールの手順]**」タブを開きます。 アウトバウンドワークフローのタッチポイントシーケンスの上にある「**[!UICONTROL 書き方をカスタマイズ]**」を選択して、プロファイル設定にアクセスすることもできます。
 
-コンテキストは、**[!UICONTROL メール作成コンテキスト]**&#x200B;領域のプレーンマークダウンに書きます。
+「**[!UICONTROL メールの手順]**」エリアにプレーンマークダウンでコンテキストを書きます。
 これを使用して、次の項目を定義します。
 
 * トーンとボイス
